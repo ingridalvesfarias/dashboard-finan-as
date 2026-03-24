@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financify | Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="logo">Financ<span class="neon">ify</span></div>
+            <nav>
+                <a href="#" class="active"><span class="icon">🏠</span><span class="nav-text">Início</span></a>
+                <a href="#"><span class="icon">📊</span><span class="nav-text">Relatórios</span></a>
+                <a href="#"><span class="icon">💳</span><span class="nav-text">Cartões</span></a>
+                <a href="#"><span class="icon">⚙️</span><span class="nav-text">Ajustes</span></a>
+            </nav>
+        </aside>
+
+        <header class="header">
+            <div class="search-bar">
+                <input type="text" placeholder="Buscar...">
+            </div>
+            <div class="user-profile">
+                <span class="user-name">Ingrid Farias</span>
+                <div class="avatar">IF</div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <section class="overview">
+                <div class="card balance">
+                    <p>Saldo Total</p>
+                    <h2>R$ 12.450,00</h2>
+                    <span class="trend up">+2.5%</span>
+                </div>
+                <div class="card expenses">
+                    <p>Gastos Mensais</p>
+                    <h2>R$ 3.120,40</h2>
+                    <span class="trend down">-1.2%</span>
+                </div>
+                <div class="card savings">
+                    <p>Investimentos</p>
+                    <h2>R$ 45.800,00</h2>
+                    <span class="trend up">+5.1%</span>
+                </div>
+            </section>
+
+            <section class="transactions-container">
+                <h3>Transações Recentes</h3>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Data</th>
+                                <th>Descrição</th>
+                                <th>Categoria</th>
+                                <th>Valor</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>23/03</td>
+                                <td>Assinatura Adobe</td>
+                                <td>Softwares</td>
+                                <td class="neg">- R$ 124,00</td>
+                            </tr>
+                            <tr>
+                                <td>22/03</td>
+                                <td>Freelance Projeto</td>
+                                <td>Receita</td>
+                                <td class="pos">+ R$ 2.500,00</td>
+                            </tr>
+                            <tr>
+                                <td>20/03</td>
+                                <td>Supermercado</td>
+                                <td>Alimentação</td>
+                                <td class="neg">- R$ 450,20</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
